@@ -1,5 +1,13 @@
 # Sales Sequence — Kế hoạch test toàn diện
 
+## Changelog
+
+| Ngày | Người chỉnh sửa | Nội dung |
+|---|---|---|
+| 23/04/2026 | Phan Hoài Nam | Tạo tài liệu |
+
+---
+
 > **Phạm vi:** toàn bộ tính năng Sales Sequence trên FE — từ cấu hình sequence, gán sequence cho chủ thể (Deal / Tiềm năng / Khách hàng), cho tới theo dõi tiến trình và xử lý tự động của BE (queue + cron + snapshot).
 > **Môi trường:** dev/staging đã bật BullMQ queue + exit-scan cron.
 
